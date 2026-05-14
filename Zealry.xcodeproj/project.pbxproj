@@ -6,6 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		94E044602F894B20007CEABF /* QuickLookThumbnailing.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 94E0445F2F894B1F007CEABF /* QuickLookThumbnailing.framework */; };
+		94E044622F894B20007CEABF /* Quartz.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 94E044612F894B20007CEABF /* Quartz.framework */; };
+		94E044692F894B20007CEABF /* ZealryThumbnail.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 94E0445D2F894B1F007CEABF /* ZealryThumbnail.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		94E044742F894B3C007CEABF /* Quartz.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 94E044612F894B20007CEABF /* Quartz.framework */; };
+		94E044802F894B3C007CEABF /* ZealryPreview.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 94E044732F894B3C007CEABF /* ZealryPreview.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		94E044912F89580B007CEABF /* zpl-render in CopyFiles */ = {isa = PBXBuildFile; fileRef = 94E044902F89580B007CEABF /* zpl-render */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		94E0443D2F89498D007CEABF /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,17 +30,88 @@
 			remoteGlobalIDString = 94E0442C2F89498B007CEABF;
 			remoteInfo = Zealry;
 		};
+		94E044672F894B20007CEABF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 94E044252F89498B007CEABF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 94E0445C2F894B1F007CEABF;
+			remoteInfo = ZealryThumbnail;
+		};
+		94E0447E2F894B3C007CEABF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 94E044252F89498B007CEABF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 94E044722F894B3C007CEABF;
+			remoteInfo = ZealryPreview;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		94E0446E2F894B20007CEABF /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				94E044802F894B3C007CEABF /* ZealryPreview.appex in Embed Foundation Extensions */,
+				94E044692F894B20007CEABF /* ZealryThumbnail.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		94E0448F2F8957C8007CEABF /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 6;
+			files = (
+				94E044912F89580B007CEABF /* zpl-render in CopyFiles */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		94E0442D2F89498B007CEABF /* Zealry.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Zealry.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		94E0443C2F89498D007CEABF /* ZealryTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ZealryTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		94E044462F89498D007CEABF /* ZealryUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ZealryUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		94E0445D2F894B1F007CEABF /* ZealryThumbnail.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ZealryThumbnail.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		94E0445F2F894B1F007CEABF /* QuickLookThumbnailing.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuickLookThumbnailing.framework; path = System/Library/Frameworks/QuickLookThumbnailing.framework; sourceTree = SDKROOT; };
+		94E044612F894B20007CEABF /* Quartz.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Quartz.framework; path = System/Library/Frameworks/Quartz.framework; sourceTree = SDKROOT; };
+		94E044732F894B3C007CEABF /* ZealryPreview.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ZealryPreview.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		94E044902F89580B007CEABF /* zpl-render */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.executable"; name = "zpl-render"; path = "zpl-render/target/release/zpl-render"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		94E0446A2F894B20007CEABF /* Exceptions for "ZealryThumbnail" folder in "ZealryThumbnail" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 94E0445C2F894B1F007CEABF /* ZealryThumbnail */;
+		};
+		94E044812F894B3C007CEABF /* Exceptions for "ZealryPreview" folder in "ZealryPreview" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 94E044722F894B3C007CEABF /* ZealryPreview */;
+		};
+		94E044922F895A92007CEABF /* Exceptions for "Zealry" folder in "Zealry" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 94E0442C2F89498B007CEABF /* Zealry */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		94E0442F2F89498B007CEABF /* Zealry */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				94E044922F895A92007CEABF /* Exceptions for "Zealry" folder in "Zealry" target */,
+			);
 			path = Zealry;
 			sourceTree = "<group>";
 		};
@@ -43,6 +123,22 @@
 		94E044492F89498D007CEABF /* ZealryUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = ZealryUITests;
+			sourceTree = "<group>";
+		};
+		94E044632F894B20007CEABF /* ZealryThumbnail */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				94E0446A2F894B20007CEABF /* Exceptions for "ZealryThumbnail" folder in "ZealryThumbnail" target */,
+			);
+			path = ZealryThumbnail;
+			sourceTree = "<group>";
+		};
+		94E044752F894B3C007CEABF /* ZealryPreview */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				94E044812F894B3C007CEABF /* Exceptions for "ZealryPreview" folder in "ZealryPreview" target */,
+			);
+			path = ZealryPreview;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -69,15 +165,36 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		94E0445A2F894B1F007CEABF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				94E044602F894B20007CEABF /* QuickLookThumbnailing.framework in Frameworks */,
+				94E044622F894B20007CEABF /* Quartz.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		94E044702F894B3C007CEABF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				94E044742F894B3C007CEABF /* Quartz.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		94E044242F89498B007CEABF = {
 			isa = PBXGroup;
 			children = (
+				94E044902F89580B007CEABF /* zpl-render */,
 				94E0442F2F89498B007CEABF /* Zealry */,
 				94E0443F2F89498D007CEABF /* ZealryTests */,
 				94E044492F89498D007CEABF /* ZealryUITests */,
+				94E044632F894B20007CEABF /* ZealryThumbnail */,
+				94E044752F894B3C007CEABF /* ZealryPreview */,
+				94E0445E2F894B1F007CEABF /* Frameworks */,
 				94E0442E2F89498B007CEABF /* Products */,
 			);
 			sourceTree = "<group>";
@@ -88,8 +205,19 @@
 				94E0442D2F89498B007CEABF /* Zealry.app */,
 				94E0443C2F89498D007CEABF /* ZealryTests.xctest */,
 				94E044462F89498D007CEABF /* ZealryUITests.xctest */,
+				94E0445D2F894B1F007CEABF /* ZealryThumbnail.appex */,
+				94E044732F894B3C007CEABF /* ZealryPreview.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		94E0445E2F894B1F007CEABF /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				94E0445F2F894B1F007CEABF /* QuickLookThumbnailing.framework */,
+				94E044612F894B20007CEABF /* Quartz.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -102,10 +230,14 @@
 				94E044292F89498B007CEABF /* Sources */,
 				94E0442A2F89498B007CEABF /* Frameworks */,
 				94E0442B2F89498B007CEABF /* Resources */,
+				94E0446E2F894B20007CEABF /* Embed Foundation Extensions */,
+				94E0448F2F8957C8007CEABF /* CopyFiles */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				94E044682F894B20007CEABF /* PBXTargetDependency */,
+				94E0447F2F894B3C007CEABF /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				94E0442F2F89498B007CEABF /* Zealry */,
@@ -163,6 +295,50 @@
 			productReference = 94E044462F89498D007CEABF /* ZealryUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		94E0445C2F894B1F007CEABF /* ZealryThumbnail */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 94E0446B2F894B20007CEABF /* Build configuration list for PBXNativeTarget "ZealryThumbnail" */;
+			buildPhases = (
+				94E044592F894B1F007CEABF /* Sources */,
+				94E0445A2F894B1F007CEABF /* Frameworks */,
+				94E0445B2F894B1F007CEABF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				94E044632F894B20007CEABF /* ZealryThumbnail */,
+			);
+			name = ZealryThumbnail;
+			packageProductDependencies = (
+			);
+			productName = ZealryThumbnail;
+			productReference = 94E0445D2F894B1F007CEABF /* ZealryThumbnail.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		94E044722F894B3C007CEABF /* ZealryPreview */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 94E044822F894B3C007CEABF /* Build configuration list for PBXNativeTarget "ZealryPreview" */;
+			buildPhases = (
+				94E0446F2F894B3C007CEABF /* Sources */,
+				94E044702F894B3C007CEABF /* Frameworks */,
+				94E044712F894B3C007CEABF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				94E044752F894B3C007CEABF /* ZealryPreview */,
+			);
+			name = ZealryPreview;
+			packageProductDependencies = (
+			);
+			productName = ZealryPreview;
+			productReference = 94E044732F894B3C007CEABF /* ZealryPreview.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -184,6 +360,12 @@
 						CreatedOnToolsVersion = 26.4;
 						TestTargetID = 94E0442C2F89498B007CEABF;
 					};
+					94E0445C2F894B1F007CEABF = {
+						CreatedOnToolsVersion = 26.4;
+					};
+					94E044722F894B3C007CEABF = {
+						CreatedOnToolsVersion = 26.4;
+					};
 				};
 			};
 			buildConfigurationList = 94E044282F89498B007CEABF /* Build configuration list for PBXProject "Zealry" */;
@@ -203,6 +385,8 @@
 				94E0442C2F89498B007CEABF /* Zealry */,
 				94E0443B2F89498D007CEABF /* ZealryTests */,
 				94E044452F89498D007CEABF /* ZealryUITests */,
+				94E0445C2F894B1F007CEABF /* ZealryThumbnail */,
+				94E044722F894B3C007CEABF /* ZealryPreview */,
 			);
 		};
 /* End PBXProject section */
@@ -223,6 +407,20 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		94E044442F89498D007CEABF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		94E0445B2F894B1F007CEABF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		94E044712F894B3C007CEABF /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -253,6 +451,20 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		94E044592F894B1F007CEABF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		94E0446F2F894B3C007CEABF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -265,6 +477,16 @@
 			isa = PBXTargetDependency;
 			target = 94E0442C2F89498B007CEABF /* Zealry */;
 			targetProxy = 94E044472F89498D007CEABF /* PBXContainerItemProxy */;
+		};
+		94E044682F894B20007CEABF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 94E0445C2F894B1F007CEABF /* ZealryThumbnail */;
+			targetProxy = 94E044672F894B20007CEABF /* PBXContainerItemProxy */;
+		};
+		94E0447F2F894B3C007CEABF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 94E044722F894B3C007CEABF /* ZealryPreview */;
+			targetProxy = 94E0447E2F894B3C007CEABF /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -395,10 +617,24 @@
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 578G67F2NQ;
 				ENABLE_APP_SANDBOX = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Zealry/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Zealry;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -425,10 +661,24 @@
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 578G67F2NQ;
 				ENABLE_APP_SANDBOX = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Zealry/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Zealry;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -523,6 +773,126 @@
 			};
 			name = Release;
 		};
+		94E0446C2F894B20007CEABF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 578G67F2NQ;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ZealryThumbnail/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ZealryThumbnail;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.talkabel.Zealry.ZealryThumbnail;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		94E0446D2F894B20007CEABF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 578G67F2NQ;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ZealryThumbnail/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ZealryThumbnail;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.talkabel.Zealry.ZealryThumbnail;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		94E044832F894B3C007CEABF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 578G67F2NQ;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ZealryPreview/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ZealryPreview;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.talkabel.Zealry.ZealryPreview;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		94E044842F894B3C007CEABF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 578G67F2NQ;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ZealryPreview/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ZealryPreview;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.talkabel.Zealry.ZealryPreview;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -558,6 +928,24 @@
 			buildConfigurations = (
 				94E044572F89498D007CEABF /* Debug */,
 				94E044582F89498D007CEABF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		94E0446B2F894B20007CEABF /* Build configuration list for PBXNativeTarget "ZealryThumbnail" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				94E0446C2F894B20007CEABF /* Debug */,
+				94E0446D2F894B20007CEABF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		94E044822F894B3C007CEABF /* Build configuration list for PBXNativeTarget "ZealryPreview" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				94E044832F894B3C007CEABF /* Debug */,
+				94E044842F894B3C007CEABF /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
